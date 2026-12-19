@@ -14,6 +14,7 @@ Herramienta gratuita de diseño bioclimático en el navegador, para arquitectos 
 ```
 index.html            La página completa (diseño SVG, estilos, clima por defecto y código), en un solo archivo.
 404.html              Página de error.
+legal/index.html      Aviso de privacidad, condiciones de uso y créditos.
 robots.txt            Para buscadores.
 sitemap.xml           Para buscadores.
 CNAME                 Dominio de GitHub Pages (cartasolar.com).
